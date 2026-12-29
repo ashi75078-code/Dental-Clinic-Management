@@ -1,0 +1,20 @@
+# Database files (auto-created when the app runs)
+*.db
+*.sqlite
+*.sqlite3
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment & secrets
+.env
+.streamlit/secrets.toml
+
+# Editor & OS files
+.vscode/
+.DS_Store
+Thumbs.db
